@@ -14,7 +14,7 @@ author_profile: false
  <p class="bx-index">LATTICE QCD <span> / </span> 2014 DATASET <span> / </span> 2026 OBSERVATIONS</p>
  <h1 id="exhibit-title">Weighing<br>the baryons<span>.</span></h1>
  <p class="bx-dek">Thirty-six particles. A numerical experiment. And the slow work of putting real measurements beside the predictions.</p>
- <div class="bx-intro-footer"><a href="#atlas">Explore all 36 masses ↓</a><a href="#quark-guide">Meet the quarks ↓</a><a href="#observation-log">See the discoveries ↓</a></div>
+ <div class="bx-intro-footer"><a href="#atlas">Explore all 36 masses ↓</a><a href="#mass-scale">Compare masses ↓</a><a href="#quark-guide">Meet the quarks ↓</a><a href="#particle-history">Explore particle history ↓</a><a href="#observation-log">See the baryon discoveries ↓</a></div>
 </section>
 <section class="bx-context" aria-labelledby="context-title">
  <div><p class="bx-tag">01 / THE EXPERIMENT</p><h2 id="context-title">A scale for particles we couldn’t yet see</h2></div>
@@ -142,6 +142,7 @@ author_profile: false
 </section>
 
 <section class="bx-section bx-scale" id="mass-scale" aria-labelledby="scale-title">
+ <span id="scale" aria-hidden="true"></span>
  <p class="bx-tag">03 / ORDERS OF MAGNITUDE</p><h2 id="scale-title">From an electron to a cell</h2>
  <p>Equal distance here means equal multiplication. The overview spans 19 powers of ten; the second ruler magnifies a four-decade window around the object you pick. The shaded band marks the range of our 36 baryon predictions, from 2.254 to 14.366 GeV/c².</p>
  <div class="bx-scale-interactive" hidden>
@@ -264,9 +265,11 @@ author_profile: false
  <p>We used measured spin-averaged charmonium and bottomonium masses as reference offsets. Then we compared results at two lattice spacings and seven pion masses, extrapolating to the continuum and physical light-quark masses. The atlas retains the paper’s two uncertainty terms. In its notation, a star marks spin 3/2 (the identical-flavor Ω<sub>ccc</sub> and Ω<sub>bbb</sub> are also spin 3/2 without stars); primes distinguish different spin-1/2 states. <a href="https://arxiv.org/abs/1409.0497">Read the methods and results</a>.</p>
 </section>
 
+{% include zsb-particle-history.html %}
+
 <div class="baryon-main" id="observation-log">
 <section class="bx-section bx-observe" aria-labelledby="follow-up-title">
-  <p class="bx-tag">06 / AFTER THE PAPER</p><h2 id="follow-up-title">The experimental column fills in</h2>
+  <p class="bx-tag">07 / AFTER THE PAPER</p><h2 id="follow-up-title">The experimental column fills in</h2>
   <p>LHCb has now observed four charge states that match three prediction rows whose experimental entries were empty in 2014.</p>
  <dl class="baryon-stats">
   <div><dt>Blank rows in 2014</dt><dd>22 <small>of 36</small></dd></div>
