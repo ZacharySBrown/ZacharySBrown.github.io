@@ -143,32 +143,116 @@ author_profile: false
 
 <section class="bx-section bx-scale" id="mass-scale" aria-labelledby="scale-title">
  <p class="bx-tag">03 / ORDERS OF MAGNITUDE</p><h2 id="scale-title">From an electron to a cell</h2>
- <p>Equal steps on this ruler mean multiplication, not addition. The strip shows where the baryons in this study sit among a few familiar masses. The long jump to a cell is real.</p>
- <div class="bx-scale-ruler" role="img" aria-label="Logarithmic mass scale from ten to the minus four through ten to the fifteen gigaelectronvolts per c squared. The electron is near the low end, the proton, helium nucleus, calculated baryons and carbon atom are clustered around 1 to 14, and a cell is near the high end.">
-  <div class="bx-scale-track" aria-hidden="true"><i style="--scale:3.7285%"></i><i style="--scale:20.9070%"></i><i style="--scale:24.0600%"></i><i class="bx-range" style="--scale:22.9103%;--extent:4.2336%"></i><i style="--scale:26.5703%"></i><i style="--scale:98.6786%"></i></div>
-  <div class="bx-scale-ticks" aria-hidden="true"><span style="--scale:0%">10⁻⁴</span><span style="--scale:21.052631578947366%">10⁰</span><span style="--scale:47.368421052631575%">10⁵</span><span style="--scale:73.68421052631578%">10¹⁰</span><span style="--scale:100%">10¹⁵</span></div>
+ <p>Equal distance here means equal multiplication. The overview spans 19 powers of ten; the second ruler magnifies a four-decade window around the object you pick. The shaded band marks the range of our 36 baryon predictions, from 2.254 to 14.366 GeV/c².</p>
+ <div class="bx-scale-interactive" hidden>
+  <div class="bx-scale-window">
+  <div class="bx-scale-ruler">
+   <p class="bx-scale-caption">Full range <span>Log scale · GeV/c²</span></p>
+   <div class="bx-scale-track bx-overview" aria-hidden="true">
+    <i class="bx-scale-anchor" style="--scale:3.728526%"></i>
+    <i class="bx-scale-anchor" style="--scale:16.551544%"></i>
+    <i class="bx-scale-anchor" style="--scale:20.906994%"></i>
+    <i class="bx-scale-anchor" style="--scale:24.059112%"></i>
+    <i class="bx-scale-anchor" style="--scale:24.060019%"></i>
+    <i class="bx-scale-anchor" style="--scale:26.570323%"></i>
+    <i class="bx-scale-anchor" style="--scale:32.933728%"></i>
+    <i class="bx-scale-anchor" style="--scale:46.212383%"></i>
+    <i class="bx-scale-anchor" style="--scale:54.398366%"></i>
+    <i class="bx-scale-anchor" style="--scale:64.013595%"></i>
+    <i class="bx-scale-anchor" style="--scale:70.816680%"></i>
+    <i class="bx-scale-anchor" style="--scale:82.160344%"></i>
+    <i class="bx-scale-anchor" style="--scale:91.831058%"></i>
+    <i class="bx-scale-anchor" style="--scale:98.678584%"></i>
+    <i class="bx-range" style="--scale:22.910284%;--extent:4.233589%"></i>
+    <i class="bx-scale-delta"></i><i class="bx-scale-omega"></i><i class="bx-scale-active"></i>
+   </div>
+   <div class="bx-scale-ticks" aria-hidden="true"><span style="--scale:0%">10⁻⁴</span><span style="--scale:21.052631578947366%">10⁰</span><span style="--scale:47.368421052631575%">10⁵</span><span style="--scale:73.68421052631578%">10¹⁰</span><span style="--scale:100%">10¹⁵</span></div>
+   <p class="bx-scale-caption bx-zoom-caption"><span>Local window · Log scale</span></p>
+   <div class="bx-scale-track bx-zoom-track" aria-hidden="true"></div>
+   <div class="bx-scale-ticks bx-zoom-ticks" aria-hidden="true"></div>
+   <p class="bx-scale-key"><span>● Selection</span> <span>│ Ωcc⁺ reference</span> <span>▬ Study range</span></p>
+  </div>
+  <div class="bx-scale-result" aria-live="polite" aria-atomic="true">
+    <div><p class="bx-sr-only">Selected mass:</p><p class="bx-scale-selected">Ωcc⁺ baryon</p><p class="bx-scale-mass">3.7259 GeV/c²</p></div>
+    <div><p class="bx-scale-ratio">Reference mass · LHCb 2026</p><p class="bx-scale-desc">The baryon LHCb measured in 2026. Reference point for this ruler.</p><a class="bx-scale-source" href="#omega-cc-plus">Observation details</a></div>
+  </div>
+  </div>
+  <div class="bx-scale-families" aria-label="Choose an object to compare">
+   <div class="bx-scale-family" role="group" aria-labelledby="scale-family-0">
+    <p id="scale-family-0">Particles</p><div><button type="button" aria-pressed="false" data-key="electron" data-g="0.00051099895069" data-mass="0.511 MeV/c²" data-desc="A lepton, not a quark or a hadron." data-source="https://physics.nist.gov/cgi-bin/cuu/Value?mec2mev" data-source-label="CODATA mass">Electron</button>
+    <button type="button" aria-pressed="false" data-key="pion" data-g="0.13957039" data-mass="139.570 MeV/c²" data-desc="The π⁺ is a light meson with an up quark and a down antiquark as its valence pair." data-source="https://pdgprod.lbl.gov/pdgprod/pdgLive/DataBlock.action?node=S008M" data-source-label="Particle Data Group">Charged pion</button>
+    <button type="button" aria-pressed="false" data-key="proton" data-g="0.93827208943" data-mass="0.938 GeV/c²" data-desc="A familiar baryon with three valence quarks: uud." data-source="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=47" data-source-label="CODATA mass">Proton</button>
+    <button type="button" aria-pressed="true" data-key="omega" data-g="3.7259" data-mass="3.7259 GeV/c²" data-desc="The baryon LHCb measured in 2026. Reference point for this ruler." data-source="#omega-cc-plus" data-source-label="Observation details">Ωcc⁺ baryon</button>
+    <button type="button" aria-pressed="false" data-key="helium" data-g="3.7273794118" data-mass="3.7274 GeV/c²" data-desc="Two protons and two neutrons, no electrons. Only 0.04% heavier than one Ωcc⁺ baryon." data-source="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=48" data-source-label="CODATA mass">Helium-4 nucleus</button>
+    <button type="button" aria-pressed="false" data-key="carbon" data-g="11.17792922904" data-mass="11.178 GeV/c²" data-desc="A neutral atom of a specific isotope, exactly 12 atomic mass units by definition." data-source="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf" data-source-label="CODATA conversion">Carbon-12 atom</button></div>
+   </div>
+   <div class="bx-scale-family" role="group" aria-labelledby="scale-family-1">
+    <p id="scale-family-1">Molecules and complexes</p><div><button type="button" aria-pressed="false" data-key="caffeine" data-g="180.88739864540125" data-mass="≈180.9 GeV/c²" data-desc="One molecule, using the standard isotopic-average molecular mass of 194.19 Da." data-source="https://webbook.nist.gov/cgi/cbook.cgi?ID=C58082&amp;Mask=FFF" data-source-label="NIST molecular mass">Caffeine molecule</button>
+    <button type="button" aria-pressed="false" data-key="hemoglobin" data-g="60304.9281906708" data-mass="≈6.03 × 10⁴ GeV/c²" data-desc="64.74 kDa for one human deoxyhemoglobin tetramer in the structure record." data-source="https://www.rcsb.org/structure/2HHB" data-source-label="Protein structure">Hemoglobin</button>
+    <button type="button" aria-pressed="false" data-key="ribosome" data-g="2166155.0698959203" data-mass="≈2.17 × 10⁶ GeV/c²" data-desc="One 70S ribosome from Thermus thermophilus, measured at about 2.33 MDa." data-source="https://pmc.ncbi.nlm.nih.gov/articles/PMC1149426/" data-source-label="Mass measurement, Table 1">Bacterial ribosome</button></div>
+   </div>
+   <div class="bx-scale-family" role="group" aria-labelledby="scale-family-2">
+    <p id="scale-family-2">Viruses, genomes and cells</p><div><button type="button" aria-pressed="false" data-key="virus" data-g="145406229.387762" data-mass="≈1.45 × 10⁸ GeV/c²" data-desc="One intact human adenovirus type 5 particle, measured at 156.1 MDa." data-source="https://pubmed.ncbi.nlm.nih.gov/35023731/" data-source-label="Particle mass study">Adenovirus particle</button>
+    <button type="button" aria-pressed="false" data-key="genome" data-g="2852128620.87319" data-mass="≈2.85 × 10⁹ GeV/c²" data-desc="E. coli K-12 DNA alone: 4.64 million base pairs × roughly 660 Da per pair, without associated proteins." data-source="https://pubmed.ncbi.nlm.nih.gov/9278503/" data-source-label="Genome sequence">Bacterial chromosome</button>
+    <button type="button" aria-pressed="false" data-key="bacterium" data-g="407817091496.26" data-mass="≈4.08 × 10¹¹ GeV/c²" data-desc="About 0.73 pg, the measured median wet mass of early stationary-phase cells in one study." data-source="https://pmc.ncbi.nlm.nih.gov/articles/PMC3699654/" data-source-label="Single-cell mass study">E. coli cell</button>
+    <button type="button" aria-pressed="false" data-key="yeast" data-g="28047943019461.195" data-mass="≈2.80 × 10¹³ GeV/c²" data-desc="One measured budding yeast cell was around 50 pg. This is an example, not a universal yeast mass." data-source="https://pmc.ncbi.nlm.nih.gov/articles/PMC9217925/" data-source-label="Single-cell mass example, Fig. 2b">Budding yeast cell</button>
+    <button type="button" aria-pressed="false" data-key="cell" data-g="560958860380000" data-mass="≈5.61 × 10¹⁴ GeV/c²" data-desc="An illustrative 1 ng cell. The cited HeLa examples ranged from about 1 to 4 ng." data-source="https://pmc.ncbi.nlm.nih.gov/articles/PMC3804646/" data-source-label="HeLa cell measurements">Mammalian cell</button></div>
+   </div>
+  </div>
  </div>
- <div class="bx-compare">
-  <article><h3>Electron</h3><p><strong>0.511 MeV/c²</strong><br>A lepton, not a quark or a hadron.</p><a href="https://physics.nist.gov/cgi-bin/cuu/Value?mec2mev">CODATA mass</a></article>
-  <article><h3>Proton</h3><p><strong>0.938 GeV/c²</strong><br>A familiar baryon with three valence quarks: <i>uud</i>.</p><a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=47">CODATA mass</a></article>
-  <article class="bx-favorite"><h3>Helium-4 nucleus</h3><p><strong>3.7274 GeV/c²</strong><br>Two protons plus two neutrons, no electrons. The newly observed Ω<sub>cc</sub><sup>+</sup> weighs 3.7259 GeV/c²: nearly the same total mass, in one baryon instead of four nucleons.</p><a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=48">CODATA mass</a></article>
-  <article><h3>The 36 calculated baryons</h3><p><strong>2.254–14.366 GeV/c²</strong><br>From Λ<sub>c</sub> to Ω<sub>bbb</sub>, a span of more than sixfold. The predicted Ω<sub>bbb</sub> alone is 15.3 proton masses, and has not been observed.</p><a href="#atlas">Mass atlas</a></article>
-  <article><h3>Carbon-12 atom</h3><p><strong>11.178 GeV/c²</strong><br>A particular isotope, with its electrons. Its mass is exactly 12 atomic mass units by definition.</p><a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf">CODATA conversion</a></article>
-  <article><h3>One mammalian cell</h3><p><strong>≈5.6 × 10<sup>14</sup> GeV/c²</strong><br>Mass equivalent for an illustrative 1-ng cell, not a universal cell mass. The original cell experiment measured examples around 1–4 ng.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3804646/">Cell measurements</a></article>
- </div>
+ <details class="bx-scale-all">
+  <summary>Masses and sources for all 14 objects</summary>
+  <div class="bx-compare"><article><h3>Electron</h3><p><strong>0.511 MeV/c²</strong><br>A lepton, not a quark or a hadron.</p><a href="https://physics.nist.gov/cgi-bin/cuu/Value?mec2mev">CODATA mass</a></article>
+  <article><h3>Charged pion</h3><p><strong>139.570 MeV/c²</strong><br>The π⁺ is a light meson with an up quark and a down antiquark as its valence pair.</p><a href="https://pdgprod.lbl.gov/pdgprod/pdgLive/DataBlock.action?node=S008M">Particle Data Group</a></article>
+  <article><h3>Proton</h3><p><strong>0.938 GeV/c²</strong><br>A familiar baryon with three valence quarks: uud.</p><a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=47">CODATA mass</a></article>
+  <article class="bx-favorite"><h3>Ωcc⁺ baryon</h3><p><strong>3.7259 GeV/c²</strong><br>The baryon LHCb measured in 2026. Reference point for this ruler.</p><a href="#omega-cc-plus">Observation details</a></article>
+  <article><h3>Helium-4 nucleus</h3><p><strong>3.7274 GeV/c²</strong><br>Two protons and two neutrons, no electrons. Only 0.04% heavier than one Ωcc⁺ baryon.</p><a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=48">CODATA mass</a></article>
+  <article><h3>Carbon-12 atom</h3><p><strong>11.178 GeV/c²</strong><br>A neutral atom of a specific isotope, exactly 12 atomic mass units by definition.</p><a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf">CODATA conversion</a></article>
+  <article><h3>Caffeine molecule</h3><p><strong>≈180.9 GeV/c²</strong><br>One molecule, using the standard isotopic-average molecular mass of 194.19 Da.</p><a href="https://webbook.nist.gov/cgi/cbook.cgi?ID=C58082&amp;Mask=FFF">NIST molecular mass</a></article>
+  <article><h3>Hemoglobin</h3><p><strong>≈6.03 × 10⁴ GeV/c²</strong><br>64.74 kDa for one human deoxyhemoglobin tetramer in the structure record.</p><a href="https://www.rcsb.org/structure/2HHB">Protein structure</a></article>
+  <article><h3>Bacterial ribosome</h3><p><strong>≈2.17 × 10⁶ GeV/c²</strong><br>One 70S ribosome from Thermus thermophilus, measured at about 2.33 MDa.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1149426/">Mass measurement, Table 1</a></article>
+  <article><h3>Adenovirus particle</h3><p><strong>≈1.45 × 10⁸ GeV/c²</strong><br>One intact human adenovirus type 5 particle, measured at 156.1 MDa.</p><a href="https://pubmed.ncbi.nlm.nih.gov/35023731/">Particle mass study</a></article>
+  <article><h3>Bacterial chromosome</h3><p><strong>≈2.85 × 10⁹ GeV/c²</strong><br>E. coli K-12 DNA alone: 4.64 million base pairs × roughly 660 Da per pair, without associated proteins.</p><a href="https://pubmed.ncbi.nlm.nih.gov/9278503/">Genome sequence</a></article>
+  <article><h3>E. coli cell</h3><p><strong>≈4.08 × 10¹¹ GeV/c²</strong><br>About 0.73 pg, the measured median wet mass of early stationary-phase cells in one study.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3699654/">Single-cell mass study</a></article>
+  <article><h3>Budding yeast cell</h3><p><strong>≈2.80 × 10¹³ GeV/c²</strong><br>One measured budding yeast cell was around 50 pg. This is an example, not a universal yeast mass.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9217925/">Single-cell mass example, Fig. 2b</a></article>
+  <article><h3>Mammalian cell</h3><p><strong>≈5.61 × 10¹⁴ GeV/c²</strong><br>An illustrative 1 ng cell. The cited HeLa examples ranged from about 1 to 4 ng.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3804646/">HeLa cell measurements</a></article></div>
+ </details>
 </section>
 <section class="bx-section bx-guide" id="quark-guide" aria-labelledby="guide-title">
- <p class="bx-tag">04 / THE PARTS LIST</p><h2 id="guide-title">Flavor isn’t color</h2>
- <p>Flavor tells you <em>which</em> quark you have. Color charge tells you how it participates in the strong interaction. Physicists borrowed the words red, green and blue, but the names have nothing to do with visible light.</p>
- <div class="bx-quarks" aria-label="Six quark flavors organized by generation">
-  <div><span>Generation I</span><strong><i>u</i> up</strong><strong><i>d</i> down</strong></div>
-  <div><span>Generation II</span><strong><i>c</i> charm</strong><strong><i>s</i> strange</strong></div>
-  <div><span>Generation III</span><strong><i>t</i> top</strong><strong><i>b</i> bottom</strong></div>
+ <p class="bx-tag">04 / ANATOMY OF MATTER</p><h2 id="guide-title">Fermions, flavor and color</h2>
+ <p>What kind of particle is it? Does it feel the strong force? And what happens when you bind several together? These are three different questions.</p>
+ <figure class="bx-fermi-tree">
+  <figcaption>Elementary fermions <span>All have spin ½ · Electric charge shown below in units of <i>e</i></span></figcaption>
+  <div class="bx-fermi-branches">
+   <div class="bx-fermi-group bx-qgroup">
+    <h3>Quarks <small>Carry color charge</small></h3>
+    <table aria-label="Quark flavors, generations and electric charges"><thead><tr><th scope="col">Gen.</th><th scope="col">+⅔</th><th scope="col">−⅓</th></tr></thead><tbody>
+    <tr><th scope="row">I</th><td><span class="bx-flavor-symbol">u</span> up</td><td><span class="bx-flavor-symbol">d</span> down</td></tr>
+    <tr><th scope="row">II</th><td><span class="bx-flavor-symbol">c</span> charm</td><td><span class="bx-flavor-symbol">s</span> strange</td></tr>
+    <tr><th scope="row">III</th><td><span class="bx-flavor-symbol">t</span> top</td><td><span class="bx-flavor-symbol">b</span> bottom</td></tr>
+    </tbody></table>
+   </div>
+   <div class="bx-fermi-group bx-lgroup">
+    <h3>Leptons <small>No color charge</small></h3>
+    <table aria-label="Lepton flavors, generations and electric charges"><thead><tr><th scope="col">Gen.</th><th scope="col">−1</th><th scope="col">0</th></tr></thead><tbody>
+    <tr><th scope="row">I</th><td><span class="bx-flavor-symbol">e⁻</span> electron</td><td><span class="bx-flavor-symbol">νe</span> electron neutrino</td></tr>
+    <tr><th scope="row">II</th><td><span class="bx-flavor-symbol">μ⁻</span> muon</td><td><span class="bx-flavor-symbol">νμ</span> muon neutrino</td></tr>
+    <tr><th scope="row">III</th><td><span class="bx-flavor-symbol">τ⁻</span> tau</td><td><span class="bx-flavor-symbol">ντ</span> tau neutrino</td></tr>
+    </tbody></table>
+   </div>
+  </div>
+  <p class="bx-aside">Each row is a generation; each named entry is a flavor. These are the particles, not their antiparticles. Antiquarks have the opposite electric charge and carry anticolor.</p>
+ </figure>
+ <div class="bx-color-plate">
+   <div><p class="bx-tag">FLAVOR · IDENTITY</p><h3>Up, down, charm…</h3><p>Flavor names which type of quark you’re talking about. It does not assign that quark a color.</p></div>
+   <div><p class="bx-tag">COLOR · STRONG CHARGE</p><h3>Red, green, blue</h3><div class="bx-rgb" aria-label="Three conventional color-charge basis labels"><span>red</span><span>green</span><span>blue</span></div><p>These are labels for three quantum basis states of a quark’s strong charge, not light or pigment. Antiquarks carry anticolor; gluons carry color and anticolor and mediate the strong interaction. The observable hadrons below are color singlets.</p></div>
  </div>
- <div class="bx-guide-grid">
-  <article><h3>The color bookkeeping</h3><p>Quarks carry color charge; antiquarks carry anticolor. Gluons carry color and anticolor, too. The observed hadrons are color singlets. The three swatches illustrate the names, not fixed pigments assigned to a flavor.</p><div class="bx-rgb"><span>red</span><span>green</span><span>blue</span></div><p><a href="https://www.energy.gov/science/doe-explainsquantum-chromodynamics">DOE on quantum chromodynamics</a></p></article>
-  <article><h3>Two or three valence constituents?</h3><p>A conventional meson is a quark and an antiquark. The π<sup>+</sup> for instance is <i>u</i> plus anti-<i>d</i>. A conventional baryon has three valence quarks: <i>uud</i> for a proton, or <i>ccs</i> for Ω<sub>cc</sub><sup>+</sup>. Valence content is a label, not the whole quantum state; gluons and sea quark–antiquark pairs are part of the picture.</p><p><a href="https://home.cern/new-piece-matter-antimatter-puzzle/">CERN on mesons and baryons</a> · <a href="https://home.cern/science/physics/standard-model/">CERN on the six flavors</a></p></article>
+ <div class="bx-hadron-examples" aria-label="Two examples of how quarks form conventional hadrons">
+  <article><p class="bx-tag">MESON · QUARK + ANTIQUARK</p><h3>Positive pion · π<sup>+</sup></h3><p class="bx-valence"><span>u</span> <span class="bx-antiquark">d̄</span></p><p>Spin 0, so it’s a composite <strong>boson</strong>. The bound state combines color with anticolor into a singlet.</p></article>
+  <article><p class="bx-tag">BARYON · THREE QUARKS</p><h3>Doubly charmed omega · Ω<sub>cc</sub><sup>+</sup></h3><p class="bx-valence"><span>c</span> <span>c</span> <span>s</span></p><p>Its ground state has spin ½, so it’s a composite <strong>fermion</strong>. These labels show valence content, not the entire state; gluons and sea quark–antiquark pairs are also part of the picture.</p></article>
  </div>
+ <p class="bx-aside">The shortcut: half-integer spin means fermion; integer spin means boson. That rule covers composites as well as elementary particles. Not every hadron is a conventional meson or baryon.</p>
+ <p class="bx-side-links"><a href="https://www.energy.gov/science/doe-explainsbosons-and-fermions">DOE: fermions and bosons</a> · <a href="https://home.cern/science/physics/standard-model/">CERN: the Standard Model</a> · <a href="https://www.energy.gov/science/doe-explainsquantum-chromodynamics">DOE: quantum chromodynamics</a> · <a href="https://pdg.lbl.gov/2024/download/db2024.pdf#page=232">PDG: the quark model</a></p>
 </section>
 <section class="bx-section bx-method" id="method" aria-labelledby="method-title">
  <p class="bx-tag">05 / THE NUMERICAL EXPERIMENT</p><h2 id="method-title">Light quarks and very heavy ones</h2>
