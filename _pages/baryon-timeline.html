@@ -1,26 +1,195 @@
 ---
 layout: splash
-title: "The blank column"
-excerpt: "A timeline of experimentally observed baryons from the predictions in Table XVIII of Brown et al. (2014)."
+title: "Weighing the Baryons"
+excerpt: "An interactive exhibit of 36 lattice QCD baryon masses, the quarks inside them, and the LHCb observations that followed."
 permalink: /baryon-timeline/
 author_profile: false
 ---
 <link rel="stylesheet" href="{{ '/assets/css/baryon-timeline.css' | relative_url }}">
 
-<article class="baryon-sheet" aria-labelledby="baryon-title">
- <header class="baryon-hero">
-  <p class="baryon-kicker">Research notebook <span> / </span> Plate XVIII <span> / </span> <time datetime="2026-12-18">18 Dec 2026</time></p>
-  <h1 id="baryon-title">The blank column.</h1>
-  <p class="baryon-dek">From lattice prediction to particle discovery.</p>
-  <p>In 2014, William Detmold, Stefan Meinel, Kostas Orginos and I published <a href="https://doi.org/10.1103/PhysRevD.90.094507">a lattice QCD calculation of 36 baryon masses</a>. Some already had an experimental value to compare against. Others ended in an ellipsis. This timeline tracks the blanks that experiments have since filled.</p>
- </header>
+<script defer src="{{ '/assets/js/baryon-timeline.js' | relative_url }}"></script>
+<article class="baryon-sheet bx-exhibit" aria-labelledby="exhibit-title">
+
+<section class="bx-intro" aria-labelledby="exhibit-title">
+ <p class="bx-index">LATTICE QCD <span> / </span> 2014 DATASET <span> / </span> 2026 OBSERVATIONS</p>
+ <h1 id="exhibit-title">Weighing<br>the baryons<span>.</span></h1>
+ <p class="bx-dek">Thirty-six particles. A numerical experiment. And the slow work of putting real measurements beside the predictions.</p>
+ <div class="bx-intro-footer"><a href="#atlas">Explore all 36 masses ↓</a><a href="#quark-guide">Meet the quarks ↓</a><a href="#observation-log">See the discoveries ↓</a></div>
+</section>
+<section class="bx-context" aria-labelledby="context-title">
+ <div><p class="bx-tag">01 / THE EXPERIMENT</p><h2 id="context-title">A scale for particles we couldn’t yet see</h2></div>
+ <div><p>For my doctoral research, William Detmold, Stefan Meinel, Kostas Orginos and I used lattice quantum chromodynamics to calculate masses across the ground-state charm and bottom baryon spectrum. We compared the calculation with particles that had already been measured. Where experiments had yet to find a state, we left the experimental column blank.</p>
+ <p>Here you can explore all 36 results from <a href="https://arxiv.org/pdf/1409.0497#page=27">Table XVIII of our paper</a>, compare them with familiar objects, and see which of those blanks experiments have since filled.</p></div>
+</section>
+<section class="bx-section" id="atlas" aria-labelledby="atlas-title">
+ <p class="bx-tag">02 / MASS ATLAS</p><h2 id="atlas-title">An atlas of 36 baryon masses</h2>
+ <p>Each dot is the central value of a lattice calculation; each diamond is a measurement, where available. A line behind the dot shows the calculation’s statistical and systematic uncertainties combined in quadrature. The horizontal scale is shared and linear; units are GeV/c² on the axis and MeV/c² in the table.</p>
+ <div class="bx-controls" hidden>
+  <label for="baryon-family">Show quark family</label>
+  <select id="baryon-family"><option value="all">All families · 36 states</option><option value="c">Single charm · 8</option><option value="cc">Double charm · 4</option><option value="ccc">Triple charm · 1</option><option value="b">Single bottom · 8</option><option value="bb">Double bottom · 4</option><option value="bbb">Triple bottom · 1</option><option value="cb">Charm + bottom · 6</option><option value="ccb">Two charms + bottom · 2</option><option value="cbb">Charm + two bottoms · 2</option></select>
+  <output id="baryon-visible" for="baryon-family" aria-live="polite">36 states</output>
+ </div>
+ <div class="bx-legend"><span><i class="bx-dot-icon"></i> Lattice prediction</span><span><i class="bx-diamond-icon"></i> Measured by the 2014 paper</span><span><i class="bx-diamond-icon bx-later-icon"></i> Observed after the paper</span></div>
+ <div class="bx-atlas">
+  <div class="bx-plotaxis" aria-hidden="true"><span>Baryon</span><div><span style="--point:0.000%">2</span><span style="--point:16.000%">4</span><span style="--point:32.000%">6</span><span style="--point:48.000%">8</span><span style="--point:64.000%">10</span><span style="--point:80.000%">12</span><span style="--point:96.000%">14</span></div><span>MeV/c²</span></div>
+  <section class="bx-family" data-family="c" style="--family:#006e87;--group:#def0ed" aria-labelledby="fam-c">
+ <h3 class="bx-family-title" id="fam-c">Single charm · 8</h3>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Lambda_c" href="#mass-Lambda_c" title="Open data for Lambda c">Λ<sub>c</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:1.575%;--width:0.914%"></i><i class="bx-marker" style="--point:2.032%"></i><i class="bx-measured" style="--point:2.292%"></i></div><span class="bx-value">2,254</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Sigma_c" href="#mass-Sigma_c" title="Open data for Sigma c">Σ<sub>c</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:3.408%;--width:0.768%"></i><i class="bx-marker" style="--point:3.792%"></i><i class="bx-measured" style="--point:3.630%"></i></div><span class="bx-value">2,474</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Sigma_c-star" href="#mass-Sigma_c-star" title="Open data for Sigma c*">Σ<sub>c</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:4.010%;--width:0.796%"></i><i class="bx-marker" style="--point:4.408%"></i><i class="bx-measured" style="--point:4.147%"></i></div><span class="bx-value">2,551</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_c" href="#mass-Xi_c" title="Open data for Xi c">Ξ<sub>c</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:3.095%;--width:0.738%"></i><i class="bx-marker" style="--point:3.464%"></i><i class="bx-measured" style="--point:3.751%"></i></div><span class="bx-value">2,433</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi-prime_c" href="#mass-Xi-prime_c" title="Open data for Xi' c">Ξ′<sub>c</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:4.243%;--width:0.697%"></i><i class="bx-marker" style="--point:4.592%"></i><i class="bx-measured" style="--point:4.614%"></i></div><span class="bx-value">2,574</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_c-star" href="#mass-Xi_c-star" title="Open data for Xi c*">Ξ<sub>c</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:4.820%;--width:0.728%"></i><i class="bx-marker" style="--point:5.184%"></i><i class="bx-measured" style="--point:5.167%"></i></div><span class="bx-value">2,648</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_c" href="#mass-Omega_c" title="Open data for Omega c">Ω<sub>c</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:5.096%;--width:0.673%"></i><i class="bx-marker" style="--point:5.432%"></i><i class="bx-measured" style="--point:5.562%"></i></div><span class="bx-value">2,679</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_c-star" href="#mass-Omega_c-star" title="Open data for Omega c*">Ω<sub>c</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:5.687%;--width:0.706%"></i><i class="bx-marker" style="--point:6.040%"></i><i class="bx-measured" style="--point:6.127%"></i></div><span class="bx-value">2,755</span></div>
+ </section>
+<section class="bx-family" data-family="cc" style="--family:#17685b;--group:#d5eae2" aria-labelledby="fam-cc">
+ <h3 class="bx-family-title" id="fam-cc">Double charm · 4</h3>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_cc" href="#mass-Xi_cc" title="Open data for Xi cc">Ξ<sub>cc</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:12.625%;--width:0.509%"></i><i class="bx-marker" style="--point:12.880%"></i><i class="bx-measured bx-new" style="--point:12.971%"></i><i class="bx-measured bx-new bx-stagger" style="--point:12.960%"></i></div><span class="bx-value">3,610</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_cc-star" href="#mass-Xi_cc-star" title="Open data for Xi cc*">Ξ<sub>cc</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:13.256%;--width:0.560%"></i><i class="bx-marker" style="--point:13.536%"></i></div><span class="bx-value">3,692</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_cc" href="#mass-Omega_cc" title="Open data for Omega cc">Ω<sub>cc</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:13.678%;--width:0.453%"></i><i class="bx-marker" style="--point:13.904%"></i><i class="bx-measured bx-new" style="--point:13.807%"></i></div><span class="bx-value">3,738</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_cc-star" href="#mass-Omega_cc-star" title="Open data for Omega cc*">Ω<sub>cc</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:14.338%;--width:0.476%"></i><i class="bx-marker" style="--point:14.576%"></i></div><span class="bx-value">3,822</span></div>
+ </section>
+<section class="bx-family" data-family="ccc" style="--family:#407a1b;--group:#e4efd7" aria-labelledby="fam-ccc">
+ <h3 class="bx-family-title" id="fam-ccc">Triple charm · 1</h3>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_ccc" href="#mass-Omega_ccc" title="Open data for Omega ccc">Ω<sub>ccc</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:22.210%;--width:0.315%"></i><i class="bx-marker" style="--point:22.368%"></i></div><span class="bx-value">4,796</span></div>
+ </section>
+<section class="bx-family" data-family="b" style="--family:#52528e;--group:#e8e5f0" aria-labelledby="fam-b">
+ <h3 class="bx-family-title" id="fam-b">Single bottom · 8</h3>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Lambda_b" href="#mass-Lambda_b" title="Open data for Lambda b">Λ<sub>b</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:28.532%;--width:0.953%"></i><i class="bx-marker" style="--point:29.008%"></i><i class="bx-measured" style="--point:28.955%"></i></div><span class="bx-value">5,626</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Sigma_b" href="#mass-Sigma_b" title="Open data for Sigma b">Σ<sub>b</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:30.351%;--width:0.995%"></i><i class="bx-marker" style="--point:30.848%"></i><i class="bx-measured" style="--point:30.508%"></i></div><span class="bx-value">5,856</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Sigma_b-star" href="#mass-Sigma_b-star" title="Open data for Sigma b*">Σ<sub>b</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:30.526%;--width:0.980%"></i><i class="bx-marker" style="--point:31.016%"></i><i class="bx-measured" style="--point:30.669%"></i></div><span class="bx-value">5,877</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_b" href="#mass-Xi_b" title="Open data for Xi b">Ξ<sub>b</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:29.788%;--width:0.760%"></i><i class="bx-marker" style="--point:30.168%"></i><i class="bx-measured" style="--point:30.325%"></i></div><span class="bx-value">5,771</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi-prime_b" href="#mass-Xi-prime_b" title="Open data for Xi' b">Ξ′<sub>b</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:31.042%;--width:0.844%"></i><i class="bx-marker" style="--point:31.464%"></i><i class="bx-measured bx-new" style="--point:31.480%"></i></div><span class="bx-value">5,933</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_b-star" href="#mass-Xi_b-star" title="Open data for Xi b*">Ξ<sub>b</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:31.254%;--width:0.852%"></i><i class="bx-marker" style="--point:31.680%"></i><i class="bx-measured" style="--point:31.564%"></i></div><span class="bx-value">5,960</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_b" href="#mass-Omega_b" title="Open data for Omega b">Ω<sub>b</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:32.039%;--width:0.817%"></i><i class="bx-marker" style="--point:32.448%"></i><i class="bx-measured" style="--point:32.374%"></i></div><span class="bx-value">6,056</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_b-star" href="#mass-Omega_b-star" title="Open data for Omega b*">Ω<sub>b</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:32.271%;--width:0.817%"></i><i class="bx-marker" style="--point:32.680%"></i></div><span class="bx-value">6,085</span></div>
+ </section>
+<section class="bx-family" data-family="bb" style="--family:#633c7f;--group:#eee4ee" aria-labelledby="fam-bb">
+ <h3 class="bx-family-title" id="fam-bb">Double bottom · 4</h3>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_bb" href="#mass-Xi_bb" title="Open data for Xi bb">Ξ<sub>bb</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:64.842%;--width:0.605%"></i><i class="bx-marker" style="--point:65.144%"></i></div><span class="bx-value">10,143</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_bb-star" href="#mass-Xi_bb-star" title="Open data for Xi bb*">Ξ<sub>bb</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:65.117%;--width:0.615%"></i><i class="bx-marker" style="--point:65.424%"></i></div><span class="bx-value">10,178</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_bb" href="#mass-Omega_bb" title="Open data for Omega bb">Ω<sub>bb</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:65.915%;--width:0.538%"></i><i class="bx-marker" style="--point:66.184%"></i></div><span class="bx-value">10,273</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_bb-star" href="#mass-Omega_bb-star" title="Open data for Omega bb*">Ω<sub>bb</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:66.190%;--width:0.547%"></i><i class="bx-marker" style="--point:66.464%"></i></div><span class="bx-value">10,308</span></div>
+ </section>
+<section class="bx-family" data-family="bbb" style="--family:#8b3659;--group:#f1e0e6" aria-labelledby="fam-bbb">
+ <h3 class="bx-family-title" id="fam-bbb">Triple bottom · 1</h3>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_bbb" href="#mass-Omega_bbb" title="Open data for Omega bbb">Ω<sub>bbb</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:98.753%;--width:0.351%"></i><i class="bx-marker" style="--point:98.928%"></i></div><span class="bx-value">14,366</span></div>
+ </section>
+<section class="bx-family" data-family="cb" style="--family:#924928;--group:#f0e4d6" aria-labelledby="fam-cb">
+ <h3 class="bx-family-title" id="fam-cb">Charm + bottom · 6</h3>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_cb" href="#mass-Xi_cb" title="Open data for Xi cb">Ξ<sub>cb</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:39.198%;--width:0.692%"></i><i class="bx-marker" style="--point:39.544%"></i></div><span class="bx-value">6,943</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi-prime_cb" href="#mass-Xi-prime_cb" title="Open data for Xi' cb">Ξ′<sub>cb</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:39.307%;--width:0.730%"></i><i class="bx-marker" style="--point:39.672%"></i></div><span class="bx-value">6,959</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Xi_cb-star" href="#mass-Xi_cb-star" title="Open data for Xi cb*">Ξ<sub>cb</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:39.515%;--width:0.730%"></i><i class="bx-marker" style="--point:39.880%"></i></div><span class="bx-value">6,985</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_cb" href="#mass-Omega_cb" title="Open data for Omega cb">Ω<sub>cb</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:39.715%;--width:0.538%"></i><i class="bx-marker" style="--point:39.984%"></i></div><span class="bx-value">6,998</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega-prime_cb" href="#mass-Omega-prime_cb" title="Open data for Omega' cb">Ω′<sub>cb</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:39.981%;--width:0.551%"></i><i class="bx-marker" style="--point:40.256%"></i></div><span class="bx-value">7,032</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_cb-star" href="#mass-Omega_cb-star" title="Open data for Omega cb*">Ω<sub>cb</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:40.192%;--width:0.560%"></i><i class="bx-marker" style="--point:40.472%"></i></div><span class="bx-value">7,059</span></div>
+ </section>
+<section class="bx-family" data-family="ccb" style="--family:#935514;--group:#f4e8cb" aria-labelledby="fam-ccb">
+ <h3 class="bx-family-title" id="fam-ccb">Two charms + bottom · 2</h3>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_ccb" href="#mass-Omega_ccb" title="Open data for Omega ccb">Ω<sub>ccb</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:47.881%;--width:0.351%"></i><i class="bx-marker" style="--point:48.056%"></i></div><span class="bx-value">8,007</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_ccb-star" href="#mass-Omega_ccb-star" title="Open data for Omega ccb*">Ω<sub>ccb</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:48.121%;--width:0.351%"></i><i class="bx-marker" style="--point:48.296%"></i></div><span class="bx-value">8,037</span></div>
+ </section>
+<section class="bx-family" data-family="cbb" style="--family:#953d39;--group:#f4dfd4" aria-labelledby="fam-cbb">
+ <h3 class="bx-family-title" id="fam-cbb">Charm + two bottoms · 2</h3>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_cbb" href="#mass-Omega_cbb" title="Open data for Omega cbb">Ω<sub>cbb</sub></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:73.388%;--width:0.345%"></i><i class="bx-marker" style="--point:73.560%"></i></div><span class="bx-value">11,195</span></div>
+ <div class="bx-row"><a class="bx-state" data-row="mass-Omega_cbb-star" href="#mass-Omega_cbb-star" title="Open data for Omega cbb*">Ω<sub>cbb</sub><sup>*</sup></a><div class="bx-track" aria-hidden="true"><i class="bx-bar" style="--lo:73.660%;--width:0.345%"></i><i class="bx-marker" style="--point:73.832%"></i></div><span class="bx-value">11,229</span></div>
+ </section>
+ </div>
+ <details class="bx-table-wrap"><summary>Read the data table (all 36 masses)</summary>
+  <div class="bx-table-scroll" tabindex="0" role="region" aria-label="Scrollable baryon mass data"><table>
+   <caption>Table XVIII as of 2014, plus confirmed observations matching previously blank rows. All masses in MeV/c². The prediction uncertainties are statistical and systematic, respectively.</caption>
+   <thead><tr><th scope="col">State</th><th scope="col">Lattice</th><th scope="col">Experiment in 2014</th><th scope="col">Later observation</th></tr></thead>
+   <tbody><tr id="mass-Lambda_c"><th scope="row">Λ<sub>c</sub></th><td>2254 ± 48 ± 31</td><td>2286.46 ± 0.14</td><td>…</td></tr>
+<tr id="mass-Sigma_c"><th scope="row">Σ<sub>c</sub></th><td>2474 ± 41 ± 25</td><td>2453.79 ± 0.11</td><td>…</td></tr>
+<tr id="mass-Sigma_c-star"><th scope="row">Σ<sub>c</sub><sup>*</sup></th><td>2551 ± 43 ± 25</td><td>2518.32 ± 0.42</td><td>…</td></tr>
+<tr id="mass-Xi_c"><th scope="row">Ξ<sub>c</sub></th><td>2433 ± 35 ± 30</td><td>2468.91 ± 0.48</td><td>…</td></tr>
+<tr id="mass-Xi-prime_c"><th scope="row">Ξ′<sub>c</sub></th><td>2574 ± 37 ± 23</td><td>2576.8 ± 2.1</td><td>…</td></tr>
+<tr id="mass-Xi_c-star"><th scope="row">Ξ<sub>c</sub><sup>*</sup></th><td>2648 ± 38 ± 25</td><td>2645.90 ± 0.38</td><td>…</td></tr>
+<tr id="mass-Omega_c"><th scope="row">Ω<sub>c</sub></th><td>2679 ± 37 ± 20</td><td>2695.2 ± 1.7</td><td>…</td></tr>
+<tr id="mass-Omega_c-star"><th scope="row">Ω<sub>c</sub><sup>*</sup></th><td>2755 ± 37 ± 24</td><td>2765.9 ± 2.0</td><td>…</td></tr>
+<tr id="mass-Xi_cc"><th scope="row">Ξ<sub>cc</sub></th><td>3610 ± 23 ± 22</td><td>…</td><td><a href="#xi-cc-double-plus">Ξcc⁺⁺ 3621.40</a> · <a href="#xi-cc-plus">Ξcc⁺ 3619.97</a></td></tr>
+<tr id="mass-Xi_cc-star"><th scope="row">Ξ<sub>cc</sub><sup>*</sup></th><td>3692 ± 28 ± 21</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_cc"><th scope="row">Ω<sub>cc</sub></th><td>3738 ± 20 ± 20</td><td>…</td><td><a href="#omega-cc-plus">Ωcc⁺ 3725.9</a></td></tr>
+<tr id="mass-Omega_cc-star"><th scope="row">Ω<sub>cc</sub><sup>*</sup></th><td>3822 ± 20 ± 22</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_ccc"><th scope="row">Ω<sub>ccc</sub></th><td>4796 ± 8 ± 18</td><td>…</td><td>…</td></tr>
+<tr id="mass-Lambda_b"><th scope="row">Λ<sub>b</sub></th><td>5626 ± 52 ± 29</td><td>5619.4 ± 0.6</td><td>…</td></tr>
+<tr id="mass-Sigma_b"><th scope="row">Σ<sub>b</sub></th><td>5856 ± 56 ± 27</td><td>5813.5 ± 1.3</td><td>…</td></tr>
+<tr id="mass-Sigma_b-star"><th scope="row">Σ<sub>b</sub><sup>*</sup></th><td>5877 ± 55 ± 27</td><td>5833.6 ± 1.3</td><td>…</td></tr>
+<tr id="mass-Xi_b"><th scope="row">Ξ<sub>b</sub></th><td>5771 ± 41 ± 24</td><td>5790.6 ± 2.0</td><td>…</td></tr>
+<tr id="mass-Xi-prime_b"><th scope="row">Ξ′<sub>b</sub></th><td>5933 ± 47 ± 24</td><td>…</td><td><a href="#xi-b-prime">Ξ′b⁻ 5935.02</a></td></tr>
+<tr id="mass-Xi_b-star"><th scope="row">Ξ<sub>b</sub><sup>*</sup></th><td>5960 ± 47 ± 25</td><td>5945.5 ± 2.3</td><td>…</td></tr>
+<tr id="mass-Omega_b"><th scope="row">Ω<sub>b</sub></th><td>6056 ± 47 ± 20</td><td>6046.8 ± 2.1</td><td>…</td></tr>
+<tr id="mass-Omega_b-star"><th scope="row">Ω<sub>b</sub><sup>*</sup></th><td>6085 ± 47 ± 20</td><td>…</td><td>…</td></tr>
+<tr id="mass-Xi_bb"><th scope="row">Ξ<sub>bb</sub></th><td>10143 ± 30 ± 23</td><td>…</td><td>…</td></tr>
+<tr id="mass-Xi_bb-star"><th scope="row">Ξ<sub>bb</sub><sup>*</sup></th><td>10178 ± 30 ± 24</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_bb"><th scope="row">Ω<sub>bb</sub></th><td>10273 ± 27 ± 20</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_bb-star"><th scope="row">Ω<sub>bb</sub><sup>*</sup></th><td>10308 ± 27 ± 21</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_bbb"><th scope="row">Ω<sub>bbb</sub></th><td>14366 ± 9 ± 20</td><td>…</td><td>…</td></tr>
+<tr id="mass-Xi_cb"><th scope="row">Ξ<sub>cb</sub></th><td>6943 ± 33 ± 28</td><td>…</td><td>…</td></tr>
+<tr id="mass-Xi-prime_cb"><th scope="row">Ξ′<sub>cb</sub></th><td>6959 ± 36 ± 28</td><td>…</td><td>…</td></tr>
+<tr id="mass-Xi_cb-star"><th scope="row">Ξ<sub>cb</sub><sup>*</sup></th><td>6985 ± 36 ± 28</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_cb"><th scope="row">Ω<sub>cb</sub></th><td>6998 ± 27 ± 20</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega-prime_cb"><th scope="row">Ω′<sub>cb</sub></th><td>7032 ± 28 ± 20</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_cb-star"><th scope="row">Ω<sub>cb</sub><sup>*</sup></th><td>7059 ± 28 ± 21</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_ccb"><th scope="row">Ω<sub>ccb</sub></th><td>8007 ± 9 ± 20</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_ccb-star"><th scope="row">Ω<sub>ccb</sub><sup>*</sup></th><td>8037 ± 9 ± 20</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_cbb"><th scope="row">Ω<sub>cbb</sub></th><td>11195 ± 8 ± 20</td><td>…</td><td>…</td></tr>
+<tr id="mass-Omega_cbb-star"><th scope="row">Ω<sub>cbb</sub><sup>*</sup></th><td>11229 ± 8 ± 20</td><td>…</td><td>…</td></tr></tbody>
+  </table></div>
+ </details>
+ <p class="bx-aside">The historical diamonds reproduce the experimental values in the original paper, not a fresh average for those 14 rows. Four later charge-state observations fill three prediction rows. A blank means no established match found as of <time datetime="2026-12-18">18 Dec 2026</time>, not that the particle cannot exist.</p>
+</section>
+
+<section class="bx-section bx-scale" id="mass-scale" aria-labelledby="scale-title">
+ <p class="bx-tag">03 / ORDERS OF MAGNITUDE</p><h2 id="scale-title">From an electron to a cell</h2>
+ <p>Equal steps on this ruler mean multiplication, not addition. The strip shows where the baryons in this study sit among a few familiar masses. The long jump to a cell is real.</p>
+ <div class="bx-scale-ruler" role="img" aria-label="Logarithmic mass scale from ten to the minus four through ten to the fifteen gigaelectronvolts per c squared. The electron is near the low end, the proton, helium nucleus, calculated baryons and carbon atom are clustered around 1 to 14, and a cell is near the high end.">
+  <div class="bx-scale-track" aria-hidden="true"><i style="--scale:3.7285%"></i><i style="--scale:20.9070%"></i><i style="--scale:24.0600%"></i><i class="bx-range" style="--scale:22.9103%;--extent:4.2336%"></i><i style="--scale:26.5703%"></i><i style="--scale:98.6786%"></i></div>
+  <div class="bx-scale-ticks" aria-hidden="true"><span style="--scale:0%">10⁻⁴</span><span style="--scale:21.052631578947366%">10⁰</span><span style="--scale:47.368421052631575%">10⁵</span><span style="--scale:73.68421052631578%">10¹⁰</span><span style="--scale:100%">10¹⁵</span></div>
+ </div>
+ <div class="bx-compare">
+  <article><h3>Electron</h3><p><strong>0.511 MeV/c²</strong><br>A lepton, not a quark or a hadron.</p><a href="https://physics.nist.gov/cgi-bin/cuu/Value?mec2mev">CODATA mass</a></article>
+  <article><h3>Proton</h3><p><strong>0.938 GeV/c²</strong><br>A familiar baryon with three valence quarks: <i>uud</i>.</p><a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=47">CODATA mass</a></article>
+  <article class="bx-favorite"><h3>Helium-4 nucleus</h3><p><strong>3.7274 GeV/c²</strong><br>Two protons plus two neutrons, no electrons. The newly observed Ω<sub>cc</sub><sup>+</sup> weighs 3.7259 GeV/c²: nearly the same total mass, in one baryon instead of four nucleons.</p><a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=48">CODATA mass</a></article>
+  <article><h3>The 36 calculated baryons</h3><p><strong>2.254–14.366 GeV/c²</strong><br>From Λ<sub>c</sub> to Ω<sub>bbb</sub>, a span of more than sixfold. The predicted Ω<sub>bbb</sub> alone is 15.3 proton masses, and has not been observed.</p><a href="#atlas">Mass atlas</a></article>
+  <article><h3>Carbon-12 atom</h3><p><strong>11.178 GeV/c²</strong><br>A particular isotope, with its electrons. Its mass is exactly 12 atomic mass units by definition.</p><a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf">CODATA conversion</a></article>
+  <article><h3>One mammalian cell</h3><p><strong>≈5.6 × 10<sup>14</sup> GeV/c²</strong><br>Mass equivalent for an illustrative 1-ng cell, not a universal cell mass. The original cell experiment measured examples around 1–4 ng.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3804646/">Cell measurements</a></article>
+ </div>
+</section>
+<section class="bx-section bx-guide" id="quark-guide" aria-labelledby="guide-title">
+ <p class="bx-tag">04 / THE PARTS LIST</p><h2 id="guide-title">Flavor isn’t color</h2>
+ <p>Flavor tells you <em>which</em> quark you have. Color charge tells you how it participates in the strong interaction. Physicists borrowed the words red, green and blue, but the names have nothing to do with visible light.</p>
+ <div class="bx-quarks" aria-label="Six quark flavors organized by generation">
+  <div><span>Generation I</span><strong><i>u</i> up</strong><strong><i>d</i> down</strong></div>
+  <div><span>Generation II</span><strong><i>c</i> charm</strong><strong><i>s</i> strange</strong></div>
+  <div><span>Generation III</span><strong><i>t</i> top</strong><strong><i>b</i> bottom</strong></div>
+ </div>
+ <div class="bx-guide-grid">
+  <article><h3>The color bookkeeping</h3><p>Quarks carry color charge; antiquarks carry anticolor. Gluons carry color and anticolor, too. The observed hadrons are color singlets. The three swatches illustrate the names, not fixed pigments assigned to a flavor.</p><div class="bx-rgb"><span>red</span><span>green</span><span>blue</span></div><p><a href="https://www.energy.gov/science/doe-explainsquantum-chromodynamics">DOE on quantum chromodynamics</a></p></article>
+  <article><h3>Two or three valence constituents?</h3><p>A conventional meson is a quark and an antiquark. The π<sup>+</sup> for instance is <i>u</i> plus anti-<i>d</i>. A conventional baryon has three valence quarks: <i>uud</i> for a proton, or <i>ccs</i> for Ω<sub>cc</sub><sup>+</sup>. Valence content is a label, not the whole quantum state; gluons and sea quark–antiquark pairs are part of the picture.</p><p><a href="https://home.cern/new-piece-matter-antimatter-puzzle/">CERN on mesons and baryons</a> · <a href="https://home.cern/science/physics/standard-model/">CERN on the six flavors</a></p></article>
+ </div>
+</section>
+<section class="bx-section bx-method" id="method" aria-labelledby="method-title">
+ <p class="bx-tag">05 / THE NUMERICAL EXPERIMENT</p><h2 id="method-title">Light quarks and very heavy ones</h2>
+ <p>On a lattice, space and Euclidean time become a finite grid. We simulated the quark and gluon fields on that grid, built correlation functions with the quantum numbers of each baryon, and extracted masses from their decay in Euclidean time. The mass is an output of the simulated interactions, not the sum of three numbers from a quark-mass table.</p>
+ <div class="bx-guide-grid">
+  <article><h3>Up, down and strange</h3><p>We used domain-wall fermions for light and strange quarks, helping preserve chiral symmetry. The light <i>u</i> and anti-<i>d</i> pion is a useful contrast: its small mass reflects its special role in the breaking of chiral symmetry. It is not a two-quark model for a heavy baryon.</p></article>
+  <article><h3>Charm and bottom</h3><p>We used a relativistic heavy-quark action for charm and nonrelativistic QCD (NRQCD) for bottom. Bottom’s mass is large compared with the typical momentum inside the hadrons studied here, so an expansion in inverse heavy-quark mass is useful. The light quarks and gluons still matter.</p></article>
+ </div>
+ <p>We used measured spin-averaged charmonium and bottomonium masses as reference offsets. Then we compared results at two lattice spacings and seven pion masses, extrapolating to the continuum and physical light-quark masses. The atlas retains the paper’s two uncertainty terms. In its notation, a star marks spin 3/2 (the identical-flavor Ω<sub>ccc</sub> and Ω<sub>bbb</sub> are also spin 3/2 without stars); primes distinguish different spin-1/2 states. <a href="https://arxiv.org/abs/1409.0497">Read the methods and results</a>.</p>
+</section>
+
+<div class="baryon-main" id="observation-log">
+<section class="bx-section bx-observe" aria-labelledby="follow-up-title">
+  <p class="bx-tag">06 / AFTER THE PAPER</p><h2 id="follow-up-title">The experimental column fills in</h2>
+  <p>LHCb has now observed four charge states that match three prediction rows whose experimental entries were empty in 2014.</p>
  <dl class="baryon-stats">
   <div><dt>Blank rows in 2014</dt><dd>22 <small>of 36</small></dd></div>
   <div><dt>Rows with new observations</dt><dd>03</dd></div>
   <div><dt>Observed charge states</dt><dd>04</dd></div>
  </dl>
- <div class="baryon-main">
- <section aria-labelledby="baryon-mass">
+ <section class="bx-diffs" aria-labelledby="baryon-mass">
   <h2 id="baryon-mass">How close were we?</h2>
   <p>Center the calculation at zero for each particle. Solid dots show the measured mass minus the original prediction. The horizontal bands show the lattice statistical and systematic errors added in quadrature, not experimental error bars. All differences are in MeV/c².</p>
   <div class="baryon-chart" role="img" aria-label="Mass differences, measurement minus lattice prediction, in MeV per c squared: primed Xi b minus, plus 2.02; Xi cc double plus, plus 11.40; Xi cc plus, plus 9.97; Omega cc plus, minus 12.1. All four differences lie within the lattice uncertainty bands.">
@@ -41,18 +210,20 @@ author_profile: false
      <p class="baryon-kicker">The baseline</p>
      <h3>Table XVIII goes public</h3>
      <p>The lattice preprint puts 36 ground-state masses side by side with the experimental values then available. Twenty-two rows have no entry in that last column.</p>
-     <a href="https://arxiv.org/pdf/1409.0497#page=27">Open Table XVIII ↗</a>
+     <a href="https://arxiv.org/pdf/1409.0497#page=27">Open Table XVIII</a>
     </div>
    </li>
-   <li class="baryon-entry" id="xi-b-prime"><time datetime="2014-11-19">NOV 2014</time><div><p class="baryon-kicker">LHCb <span>/</span> Beauty</p><h3><span aria-label="Xi b prime minus">Ξ′<sub>b</sub><sup>−</sup></span> <span class="baryon-composition">(dsb; spin-½ ground multiplet, primed state)</span></h3><p>LHCb reported the charged Ξ′b partner. This was the first post-paper measurement for its row, announced the same month the prediction was published.</p><dl class="baryon-masses" aria-label="Mass comparison in MeV per c squared"><div><dt>2014 lattice · MeV/c²</dt><dd>5933<small>±47 stat ±24 syst</small></dd></div><div><dt>Measured · MeV/c²</dt><dd>5935.02<small>±0.02 stat ±0.01 syst ±0.50 external</small></dd></div></dl><a href="https://arxiv.org/abs/1411.4849">Measurement paper ↗</a> <a href="https://home.cern/lhcb-experiment-observes-two-new-baryon-particles-never-seen-before/">Announcement ↗</a></div></li>
-   <li class="baryon-entry" id="xi-cc-double-plus"><time datetime="2017-07-06">JUL 2017</time><div><p class="baryon-kicker">LHCb <span>/</span> Doubly charmed</p><h3><span aria-label="Xi cc double plus">Ξ<sub>cc</sub><sup>++</sup></span> <span class="baryon-composition">(ucc)</span></h3><p>The doubly charged member was the first established observation in the ground-state Ξcc row.</p><dl class="baryon-masses" aria-label="Mass comparison in MeV per c squared"><div><dt>2014 lattice · MeV/c²</dt><dd>3610<small>±23 stat ±22 syst</small></dd></div><div><dt>Measured · MeV/c²</dt><dd>3621.40<small>±0.72 stat ±0.27 syst ±0.14 external</small></dd></div></dl><a href="https://arxiv.org/abs/1707.01621">Measurement paper ↗</a></div></li>
-   <li class="baryon-entry" id="xi-cc-plus"><time datetime="2026-03-17">MAR 2026</time><div><p class="baryon-kicker">LHCb <span>/</span> Doubly charmed</p><h3><span aria-label="Xi cc plus">Ξ<sub>cc</sub><sup>+</sup></span> <span class="baryon-composition">(dcc)</span></h3><p>The singly charged partner was announced at Moriond and reported above 7σ. It shares a prediction row with Ξcc⁺⁺; it does not fill a fourth row.</p><dl class="baryon-masses" aria-label="Mass comparison in MeV per c squared"><div><dt>2014 lattice · MeV/c²</dt><dd>3610<small>±23 stat ±22 syst</small></dd></div><div><dt>Measured · MeV/c²</dt><dd>3619.97<small>±0.83 stat ±0.26 syst −1.30/+1.90 lifetime</small></dd></div></dl><a href="https://arxiv.org/abs/2603.28456">Measurement paper ↗</a> <a href="https://doi.org/10.1103/dmv6-7gdv">Journal ↗</a> <a href="https://lhcb-outreach.web.cern.ch/2026/03/17/observation-of-the-doubly-charmed-heavy-proton-%CE%BEcc/">Announcement ↗</a></div></li>
-   <li class="baryon-entry" id="omega-cc-plus"><time datetime="2026-06-03">JUN 2026</time><div><p class="baryon-kicker">LHCb <span>/</span> Doubly charmed</p><h3><span aria-label="Omega cc plus">Ω<sub>cc</sub><sup>+</sup></span> <span class="baryon-composition">(scc)</span></h3><p>Announced at Beauty 2026. The September mass preprint reports 8.7σ global significance and cites our lattice calculation as reference 29.</p><dl class="baryon-masses" aria-label="Mass comparison in MeV per c squared"><div><dt>2014 lattice · MeV/c²</dt><dd>3738<small>±20 stat ±20 syst</small></dd></div><div><dt>Measured · MeV/c²</dt><dd>3725.9<small>±1.0 stat ±0.2 syst ±0.4 lifetime ±0.6 external</small></dd></div></dl><a href="https://arxiv.org/html/2609.21921">Measurement paper ↗</a> <a href="https://lhcb-outreach.web.cern.ch/2026/06/03/observation-of-the-doubly-charmed-baryon-%CF%89cc/">Announcement ↗</a></div></li>
+   <li class="baryon-entry" id="xi-b-prime"><time datetime="2014-11-19">NOV 2014</time><div><p class="baryon-kicker">LHCb <span>/</span> Beauty</p><h3><span aria-label="Xi b prime minus">Ξ′<sub>b</sub><sup>−</sup></span> <span class="baryon-composition">(dsb; spin-½ ground multiplet, primed state)</span></h3><p>LHCb reported the charged Ξ′b partner. This was the first post-paper measurement for its row, announced the same month the prediction was published.</p><dl class="baryon-masses" aria-label="Mass comparison in MeV per c squared"><div><dt>2014 lattice · MeV/c²</dt><dd>5933<small>±47 stat ±24 syst</small></dd></div><div><dt>Measured · MeV/c²</dt><dd>5935.02<small>±0.02 stat ±0.01 syst ±0.50 external</small></dd></div></dl><a href="https://arxiv.org/abs/1411.4849">Measurement paper</a> <a href="https://home.cern/lhcb-experiment-observes-two-new-baryon-particles-never-seen-before/">Announcement</a></div></li>
+   <li class="baryon-entry" id="xi-cc-double-plus"><time datetime="2017-07-06">JUL 2017</time><div><p class="baryon-kicker">LHCb <span>/</span> Doubly charmed</p><h3><span aria-label="Xi cc double plus">Ξ<sub>cc</sub><sup>++</sup></span> <span class="baryon-composition">(ucc)</span></h3><p>The doubly charged member was the first established observation in the ground-state Ξcc row.</p><dl class="baryon-masses" aria-label="Mass comparison in MeV per c squared"><div><dt>2014 lattice · MeV/c²</dt><dd>3610<small>±23 stat ±22 syst</small></dd></div><div><dt>Measured · MeV/c²</dt><dd>3621.40<small>±0.72 stat ±0.27 syst ±0.14 external</small></dd></div></dl><a href="https://arxiv.org/abs/1707.01621">Measurement paper</a></div></li>
+   <li class="baryon-entry" id="xi-cc-plus"><time datetime="2026-03-17">MAR 2026</time><div><p class="baryon-kicker">LHCb <span>/</span> Doubly charmed</p><h3><span aria-label="Xi cc plus">Ξ<sub>cc</sub><sup>+</sup></span> <span class="baryon-composition">(dcc)</span></h3><p>The singly charged partner was announced at Moriond and reported above 7σ. It shares a prediction row with Ξcc⁺⁺; it does not fill a fourth row.</p><dl class="baryon-masses" aria-label="Mass comparison in MeV per c squared"><div><dt>2014 lattice · MeV/c²</dt><dd>3610<small>±23 stat ±22 syst</small></dd></div><div><dt>Measured · MeV/c²</dt><dd>3619.97<small>±0.83 stat ±0.26 syst −1.30/+1.90 lifetime</small></dd></div></dl><a href="https://arxiv.org/abs/2603.28456">Measurement paper</a> <a href="https://doi.org/10.1103/dmv6-7gdv">Journal</a> <a href="https://lhcb-outreach.web.cern.ch/2026/03/17/observation-of-the-doubly-charmed-heavy-proton-%CE%BEcc/">Announcement</a></div></li>
+   <li class="baryon-entry" id="omega-cc-plus"><time datetime="2026-06-03">JUN 2026</time><div><p class="baryon-kicker">LHCb <span>/</span> Doubly charmed</p><h3><span aria-label="Omega cc plus">Ω<sub>cc</sub><sup>+</sup></span> <span class="baryon-composition">(scc)</span></h3><p>Announced at Beauty 2026. The September mass preprint reports 8.7σ global significance and cites our lattice calculation as reference 29.</p><dl class="baryon-masses" aria-label="Mass comparison in MeV per c squared"><div><dt>2014 lattice · MeV/c²</dt><dd>3738<small>±20 stat ±20 syst</small></dd></div><div><dt>Measured · MeV/c²</dt><dd>3725.9<small>±1.0 stat ±0.2 syst ±0.4 lifetime ±0.6 external</small></dd></div></dl><a href="https://arxiv.org/html/2609.21921">Measurement paper</a> <a href="https://lhcb-outreach.web.cern.ch/2026/06/03/observation-of-the-doubly-charmed-baryon-%CF%89cc/">Announcement</a></div></li>
   </ol>
  </section>
  <details class="baryon-notes">
   <summary>What counts as a filled blank?</summary>
   <p>Only a matching state in <a href="https://arxiv.org/pdf/1409.0497#page=27">Table XVIII</a> with an empty experimental cell and a later established observation. The 2014 lattice calculation did not resolve the two ground-state Ξ<sub>cc</sub> charge partners into separate rows. The concurrently observed Ξ<sub>b</sub><sup>*−</sup> adds a charge partner, but its row already contained a neutral-state measurement, so it is not counted. The earlier SELEX Ξ<sub>cc</sub><sup>+</sup> report at a different mass is not counted as independent confirmation of the LHCb state. For the remaining 19 blank rows, this snapshot found no qualifying observation.</p>
   <p>Experimental uncertainties are listed as quoted by each source; the figures above are mass residuals, not a precision test or an attribution of discovery. LHCb made these observations, and Brown, Detmold, Meinel and Orginos were among the groups that made predictions.</p>
- </details></div>
+ </details>
+</section>
+</div>
 </article>
