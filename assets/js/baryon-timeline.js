@@ -43,7 +43,7 @@
       lane.querySelector('[data-mark]').textContent=button.textContent;
     }
     const axis=ruler.querySelector('[data-ticks]');
-    const steps=ruler.dataset.ruler==='overview'?[-4,0,5,10,15]:[low,Math.floor((low+high)/2),high];
+    const steps=ruler.dataset.ruler==='overview'?[-4,-2,0,2,3]:[low,Math.floor((low+high)/2),high];
     axis.replaceChildren(...steps.map(i => {const s=document.createElement('span');s.textContent=power(i);s.style.left=(100*(i-low)/(high-low))+'%';return s;}));
   }
   function render(anchor) {
@@ -53,9 +53,9 @@
     choices.forEach(b=>b.setAttribute('aria-pressed',String(Object.values(pair).includes(b))));
     const masses=Object.values(pair).map(mass);
     let lo=Math.max(-4,Math.floor(Math.log10(Math.min(...masses)))-1);
-    const hi=Math.min(15,Math.max(lo+4,Math.ceil(Math.log10(Math.max(...masses)))+1));
+    const hi=Math.min(3,Math.max(lo+4,Math.ceil(Math.log10(Math.max(...masses)))+1));
     lo=Math.min(lo,hi-4);
-    showRuler(scale.querySelector('[data-ruler="overview"]'),pair,-4,15);
+    showRuler(scale.querySelector('[data-ruler="overview"]'),pair,-4,3);
     showRuler(scale.querySelector('[data-ruler="detail"]'),pair,lo,hi);
     for (const [side,b] of Object.entries(pair)) {
       const target=scale.querySelector('[data-read="'+side+'"]');
@@ -70,7 +70,7 @@
     const small=Math.abs(ratio-1);
     scale.querySelector('.bx-pair-ratio').textContent=small<.01 ?
       'Mass difference: '+(100*small).toFixed(3)+'% ('+pair.object.textContent+(ratio>1?' heavier':' lighter')+')' :
-      'Object mass ÷ particle mass: '+(ratio>999999?ratio.toExponential(2):format.format(ratio))+'×';
+      'Molecular mass ÷ particle mass: '+(ratio>999999?ratio.toExponential(2):format.format(ratio))+'×';
   }
   choices.forEach(b=>b.addEventListener('click',()=>render(b)));
   render(groups.particle.find(b=>b.dataset.key==='omega'));
