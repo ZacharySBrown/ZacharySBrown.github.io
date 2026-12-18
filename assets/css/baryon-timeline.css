@@ -1,0 +1,61 @@
+
+.baryon-sheet,.baryon-preview{--ink:#142f2a;--sub:#43564c;--paper:#f5f3e7;--rule:#b5bca8;--line:#61746a;--teal:#166450;--moss:#dfe7d4;--accent:#a34222;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+.baryon-preview{margin:0;background:#0d221d}
+.baryon-sheet,.baryon-sheet *{box-sizing:border-box}
+.baryon-sheet{margin:0 auto;max-width:76rem;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+.baryon-sheet a{color:#155946;text-decoration:underline;text-underline-offset:.2em}
+.baryon-sheet a:hover{text-decoration-thickness:2px}
+.baryon-sheet :focus-visible{outline:3px solid #ae4926;outline-offset:4px}
+.baryon-sheet h1,.baryon-sheet h2,.baryon-sheet h3,.baryon-sheet p{margin:0;border:0;padding:0}
+.baryon-hero{position:relative;isolation:isolate;padding:clamp(1.5rem,5vw,5.4rem);color:#f3f4e9;background:
+ radial-gradient(ellipse at 90% 28%,#28634f50,transparent 48%),
+ repeating-linear-gradient(90deg,#b9f3d014 0 1px,transparent 1px 29px),
+ repeating-linear-gradient(0deg,#b9f3d014 0 1px,transparent 1px 29px),#102f28}
+.baryon-hero:after{content:"";position:absolute;z-index:-1;right:8%;top:18%;width:31%;height:64%;border:1px solid #a9d8bb44;border-radius:50%;transform:rotate(-20deg);box-shadow:0 0 0 19px #a9d8bb11,0 0 0 38px #a9d8bb10}
+.baryon-hero a{color:#caeacb}
+.baryon-kicker{font:700 .72rem/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.baryon-hero .baryon-kicker{color:#b9dbbf}
+.baryon-kicker span{margin:0 .3em;opacity:.65}
+.baryon-sheet .baryon-hero h1{margin:.3em 0 0;font:400 clamp(2.7rem,8vw,7.6rem)/.98 Georgia,serif;letter-spacing:-.055em;color:inherit}
+.baryon-sheet .baryon-dek{margin:.7em 0 .8em;font:400 clamp(1.28rem,3vw,2.1rem)/1.2 Georgia,serif;color:#d7e5cc}
+.baryon-hero p:last-child{max-width:55ch}
+.baryon-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border-bottom:1px solid var(--rule)}
+.baryon-stats div{padding:clamp(.7rem,3vw,2.1rem);border-right:1px solid var(--rule)}
+.baryon-stats div:last-child{border-right:0}
+.baryon-stats dt{font:700 .68rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.baryon-stats dd{margin:0;color:var(--teal);font:400 clamp(2rem,5vw,4rem)/1.1 Georgia,serif;font-variant-numeric:lining-nums tabular-nums}
+.baryon-stats small{font:500 .72rem var(--mono);white-space:nowrap}
+.baryon-main{padding:clamp(1rem,5vw,4rem)}
+.baryon-main section+section,.baryon-notes{margin-top:clamp(2rem,5vw,4rem)}
+.baryon-sheet .baryon-main h2{font:400 clamp(1.68rem,4vw,3rem)/1.12 Georgia,serif;letter-spacing:-.035em}
+.baryon-main h2+p{max-width:67ch;margin:.65rem 0 1.25rem;color:var(--sub)}
+.baryon-chart{padding:clamp(.65rem,2.5vw,1.5rem);border:1px solid var(--rule);background:#faf9ef}
+.baryon-axis,.baryon-point{display:grid;grid-template-columns:3.1rem minmax(0,1fr) clamp(3rem,10vw,5.5rem);gap:.6rem;align-items:center}
+.baryon-axis{font:500 .66rem var(--mono);color:var(--sub);margin-bottom:.45rem}
+.baryon-axis div{display:flex;justify-content:space-between}
+.baryon-point{margin:.4rem 0}
+.baryon-rail{position:relative;height:1.75rem;background:linear-gradient(90deg,transparent 49.7%,var(--line) 49.7% 50.3%,transparent 50.3%),repeating-linear-gradient(90deg,#e3e6d8 0 1px,transparent 1px 25%)}
+.baryon-band{position:absolute;top:30%;left:calc(50% - var(--err));width:calc(2 * var(--err));height:40%;background:var(--moss);border:1px solid #688477;border-left:2px solid #688477;border-right:2px solid #688477}
+.baryon-pin{position:absolute;top:50%;left:var(--pos);width:.72rem;height:.72rem;transform:translate(-50%,-50%);background:var(--accent);border:1px solid #7d2e17;border-radius:50%}
+.baryon-residual{font:700 .76rem var(--mono);color:#8a361b}
+.baryon-sheet .baryon-log{list-style:none;margin:1.5rem 0 0;padding:0}
+.baryon-entry{display:grid;grid-template-columns:6.75rem minmax(0,1fr);margin:0;padding:0;color:var(--ink)}
+.baryon-entry time{align-self:start;color:var(--teal);font:750 .78rem/1.4 var(--mono);padding:.85rem .75rem 0 0}
+.baryon-entry>div{position:relative;padding:.65rem 0 1.8rem clamp(.7rem,2.5vw,2rem);border-left:1px solid var(--line)}
+.baryon-entry>div:before{position:absolute;content:"";top:1rem;left:0;transform:translateX(-50%);width:.45rem;height:.45rem;background:var(--teal);border-radius:50%}
+.baryon-entry .baryon-kicker{color:var(--teal)}
+.baryon-sheet .baryon-entry h3{font:400 clamp(1.3rem,3.25vw,2.25rem)/1.15 Georgia,serif;margin:.18em 0 .34em}
+.baryon-entry p:not(.baryon-kicker){max-width:62ch}
+.baryon-entry a{display:inline-block;margin:.55rem .45rem 0 0;font-size:.86rem;font-weight:650}
+.baryon-masses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5em;margin:.8rem 0;padding:.7rem;background:#e9eddd;border-left:3px solid #657969}
+.baryon-masses dt{color:var(--sub);font:700 .65rem/1.4 var(--mono);text-transform:uppercase}
+.baryon-masses dd{margin:.1em 0 0;font:700 clamp(.84rem,2.3vw,1.12rem)/1.4 var(--mono)}
+.baryon-masses dd small{display:block;font:500 .7rem/1.4 var(--mono)}
+.baryon-notes{border-top:1px solid var(--rule);color:var(--sub);padding-top:.9rem}
+.baryon-notes summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.baryon-notes p{margin:.6rem 0 0;max-width:73ch}
+@media(max-width:34rem){.baryon-hero:after{right:12%;width:29%;height:42%;top:33%}.baryon-entry{grid-template-columns:1fr}.baryon-entry time{padding:0 0 .15rem}.baryon-entry>div{margin-left:.15rem}.baryon-axis,.baryon-point{gap:.35rem;grid-template-columns:2.6rem minmax(0,1fr) 3rem}.baryon-axis{font-size:.58rem}}
+@media(max-width:23rem){.baryon-stats dt{font-size:.59rem}.baryon-masses{grid-template-columns:1fr}}
+@media print{.baryon-sheet{--paper:#fff}.baryon-hero{color:#111;background:none}.baryon-hero:after{display:none}.baryon-sheet .baryon-dek,.baryon-hero .baryon-kicker,.baryon-hero a{color:#274936}.baryon-entry>div{break-inside:avoid}}
+
+.baryon-composition{color:var(--sub);font:500 clamp(.66rem,1.6vw,.86rem)/1.4 var(--mono)}

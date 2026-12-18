@@ -142,6 +142,8 @@ Mentored graduate students on capstone projects for VCU's Masters in Decision An
 
 _Williamsburg, VA • Thesis: "Heavy hadron spectroscopy and interactions from Lattice QCD"_
 
+[The blank column: a baryon discovery timeline]({{ '/baryon-timeline/' | relative_url }})
+
 **Master of Science, Physics** | The College of William & Mary | **January 2010**
 
 _Williamsburg, VA_
