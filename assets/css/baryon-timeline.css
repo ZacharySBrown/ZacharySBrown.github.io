@@ -62,6 +62,12 @@
 
 .baryon-sheet.bx-exhibit{--ink:#142c37;--sub:#3d5562;--paper:#f4f1e6;--rule:#aebdc2;--line:#55717d;--teal:#125865;--moss:#d8e4e2;--accent:#9f4b18;max-width:76rem}
 .bx-exhibit p{max-width:72ch}
+.bx-latest-result{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem 1.15rem;padding:.75rem clamp(1.3rem,6vw,5.2rem);background:#e6eeeb;border-bottom:1px solid var(--rule);color:var(--ink);font-size:.9rem}
+.bx-exhibit .bx-latest-result p{max-width:none}
+.bx-exhibit .bx-latest-result .bx-tag{text-transform:uppercase}
+.bx-latest-result strong{font-variant-numeric:tabular-nums}
+@media print{.bx-latest-result{background:none}}
+
 .bx-exhibit .bx-intro{background:radial-gradient(ellipse at 100% 20%,#166a8570,transparent 62%),repeating-linear-gradient(0deg,#8bd8ee18 0 1px,transparent 1px 31px),repeating-linear-gradient(90deg,#8bd8ee18 0 1px,transparent 1px 31px),#102934;color:#edf3e9;padding:clamp(1.3rem,6vw,5.2rem)}
 .bx-exhibit .bx-index,.bx-exhibit .bx-tag{font:750 .69rem/1.6 var(--mono);letter-spacing:.11em;color:#145664}
 .bx-exhibit .bx-index{color:#8de1f1}.bx-index span{opacity:.7;margin:0 .25em}
